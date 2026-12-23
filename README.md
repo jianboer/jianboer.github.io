@@ -1,5 +1,8 @@
 # Jianbo Li — Personal Website
 
-Personal profile website for Jianbo Li, built with Jekyll and the Minimal Mistakes theme.
+A bilingual academic homepage hosted on GitHub Pages.
 
-The site is intended to be published with GitHub Pages at https://jianboer.github.io/.
+- English: https://jianboer.github.io/
+- 中文: https://jianboer.github.io/zh/
+
+The website uses static HTML and CSS. Edit `index.html` and `zh/index.html` to update the two versions. GitHub Actions deploys changes from `main`.
